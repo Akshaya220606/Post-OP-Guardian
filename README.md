@@ -1,4 +1,4 @@
-# Post-Op Guardian - AI-Assisted Post-Surgery Recovery Companion
+# Post-Op Guardian - Post-Surgery Recovery Companion
 
 A web-based recovery monitoring platform for post-surgery patients and doctors.
 
